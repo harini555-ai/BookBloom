@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BookBloom</title>
+    <link rel="stylesheet" href="BookBloom.css">
+</head>
+<body>
+
+    <h1>🌸 BookBloom</h1>
+
+    <div class="form-container">
+        <input type="text" id="title" placeholder="Book Title">
+        <input type="text" id="author" placeholder="Author">
+        <textarea id="description" placeholder="Description"></textarea>
+        <button onclick="addBook()">Add Book</button>
+    </div>
+
+    <h2>📚 My Books</h2>
+    <div id="bookList"></div>
+
+    <!-- Celebration Popup -->
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <h2>🎉 Congratulations!</h2>
+            <p>You completed this book!</p>
+            <button onclick="closePopup()">Close</button>
+        </div>
+    </div>
+
+<script src="BookBloom.js"></script>
+</body>
+</html>
